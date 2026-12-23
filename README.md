@@ -2,6 +2,9 @@
 
 ## Project Overview
 This project analyzes patient appointment attendance and no-show patterns using Microsoft Power BI. The goal is to explore appointment trends and understand how attendance varies by patient age, neighborhood, and SMS reminder status.
+## Dashboard Preview
+
+![Patient Appointment Analysis Dashboard](Patient_Appointment_Analysis_Screenshot.png)
 
 ## Tools & Technologies
 - Microsoft Power BI
